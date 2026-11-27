@@ -23,6 +23,12 @@
 
 (function () {
   const GIGS = [
+    { date: "2027-04-11", name: "Haddaway & Friends", location: "Hamburg, Germany", role: "DJ — Technotronic Set" },
+    { date: "2027-04-15", name: "Haddaway & Friends", location: "Offenbach, Germany", role: "DJ — Technotronic Set" },
+    { date: "2027-04-25", name: "Haddaway & Friends", location: "Oberhausen, Germany", role: "DJ — Technotronic Set" },
+    { date: "2027-05-15", name: "Love The 90s Festival", location: "Norfolk, UK", role: "DJ — Technotronic Set" },
+    { date: "2027-09-11", name: "Reminisce Festival", location: "St Helens, UK", role: "DJ — Technotronic Set" },
+    { date: "2027-10-16", name: "Technotronic", location: "Strasbourg, France", role: "Live — Technotronic Set" },
     { date: "2026-08-30", name: "Love The 90s Open Air",    location: "Bristol, UK",            role: "DJ — Technotronic Set" },
     { date: "2026-10-01", name: "D! Club",            location: "Lausanne, Switzerland",  role: "DJ — Technotronic Set" },
     { date: "2026-10-10", name: "Sandy Glade",        location: "Brean, UK",              role: "DJ — Technotronic Set" },
