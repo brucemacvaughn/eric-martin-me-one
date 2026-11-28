@@ -23,6 +23,9 @@
 
 (function () {
   const GIGS = [
+    { date: "2026-12-27", name: "Manly", location: "Sydney, Australia", role: "DJ — Technotronic Set" },
+    { date: "2026-12-31", name: "The Crown", location: "Melbourne, Australia", role: "DJ — Technotronic Set" },
+    { date: "2027-01-01", name: "The Espy", location: "Melbourne, Australia", role: "DJ — Technotronic Set" },
     { date: "2027-04-11", name: "Haddaway & Friends", location: "Hamburg, Germany", role: "DJ — Technotronic Set" },
     { date: "2027-04-15", name: "Haddaway & Friends", location: "Offenbach, Germany", role: "DJ — Technotronic Set" },
     { date: "2027-04-25", name: "Haddaway & Friends", location: "Oberhausen, Germany", role: "DJ — Technotronic Set" },
